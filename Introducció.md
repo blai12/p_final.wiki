@@ -1,0 +1,1 @@
+Bones, soc l'alumne Blai Prat Arnau. Aquest codi és del Memory, el mític joc de taula d'aperellar les cartes iguals. Està fet a partir d'un guió ja decidit pel professor. Hi ha coses no implementades que ja s'explicaran a les conclusions.
