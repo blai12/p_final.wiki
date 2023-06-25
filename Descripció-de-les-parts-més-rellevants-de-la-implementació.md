@@ -20,6 +20,7 @@ Propietats de la classe:
 Mètodes de la classe:
 
 · preload(): Es fa servir per carregar les imatges necessàries per al joc. Carrega les imatges amb noms com "back", "cb", "co", etc.
+
 · create(): Es crida després de preload() i s'encarrega de crear l'escena del joc.
 - Generació de les cartes: Es decideix el nombre de cartes i s'ordenen aleatòriament.
 - Es defineix el color de fons de la càmera principal.
