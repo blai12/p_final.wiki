@@ -11,10 +11,15 @@ Classe GameScene:
 
 Propietats de la classe:
 · username: Emmagatzema el nom d'usuari obtingut de la clau "username" de l'objecte sessionStorage.
+
 · cards: Emmagatzema un grup estàtic de sprites de cartes.
+
 · firstClick: Emmagatzema la referència a la primera carta clicada pel jugador.
+
 · score: Emmagatzema la puntuació del jugador.
+
 · correct: Emmagatzema el nombre de parelles correctes trobades pel jugador.
+
 · dificulty: Emmagatzema la dificultat del joc obtinguda de options_data.
 
 Mètodes de la classe:
